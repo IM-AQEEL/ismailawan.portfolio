@@ -92,11 +92,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function updateThemeIcon(theme) {
         if (theme === 'light') {
-            themeIcon.classList.remove('fa-moon');
+            themeIcon.classList.remove('fa-gear');
             themeIcon.classList.add('fa-sun');
         } else {
             themeIcon.classList.remove('fa-sun');
-            themeIcon.classList.add('fa-moon');
+            themeIcon.classList.add('fa-gear');
         }
     }
 });
